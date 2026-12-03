@@ -1,0 +1,83 @@
+---
+layout: default
+title: Data Access and Reuse
+permalink: /data-access-and-reuse/
+---
+
+{% include_relative styles-local.html %}
+
+<article class="about data-reuse">
+    <h1 class="brown-heading">Data Access and Reuse</h1>
+
+    <h2 class="brown-border section-heading" id="repositories">GitHub repositories</h2>
+    <section>
+      <div class="reuse-repositories">
+      <h3><a href="https://github.com/josquin-research-project/jrp-scores">Scores</a></h3>
+      <ul>
+        <li><strong>Contents:</strong> Humdrum encodings and available texts. The Humdrum files are used to generate the score downloads on work pages.</li>
+        <li><strong>License:</strong> <a class="reuse-license" rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/"><img src="{{ '/data-access-and-reuse/creative-commons.svg' | relative_url }}" alt="" width="22" height="22"> CC BY-NC 4.0</a> (<a href="https://github.com/josquin-research-project/jrp-scores/blob/main/LICENSE.txt">repository license</a>). Check individual scores for additional copyright notices and licenses.</li>
+      </ul>
+      <h3><a href="https://github.com/josquin-research-project/jrp-website">Website and metadata</a></h3>
+      <ul>
+        <li><strong>Contents:</strong> website files and <a href="https://github.com/josquin-research-project/jrp-website/tree/main/_includes/metadata">JSON datasets</a> describing works, composers, sources, modern editions, and project statistics.</li>
+        <li><strong>License:</strong> <a class="reuse-license" rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/"><img src="{{ '/data-access-and-reuse/creative-commons.svg' | relative_url }}" alt="" width="22" height="22"> CC BY-NC 4.0</a> (<a href="https://github.com/josquin-research-project/jrp-website/blob/main/LICENSE">repository license</a>).</li>
+      </ul>
+      </div>
+      <p>See <a href="/under-the-hood/">Under the Hood</a> for information about the data and generated file formats.</p>
+    </section>
+
+</article>
+
+<article class="about data-reuse">
+    <h2 class="brown-border section-heading" id="reuse">Using Josquin Research Project Editions</h2>
+    <section>
+      <p>You can use JRP scores for noncommercial teaching, research, books, articles, apps, and more, including sharing excerpts and adapting the encodings, under the score licenses listed above.</p>
+      <p><strong>How to Cite:</strong></p>
+      <ul>
+        <li><strong>The project as a whole</strong>
+          <div class="reuse-citations">
+            <p class="reuse-citation">Jesse Rodin (Director) and Benjamin Ory (Technical Director), <em>Josquin Research Project</em>, <a href="https://josquin.stanford.edu/">https://josquin.stanford.edu</a> (accessed [date]).</p>
+          </div>
+        </li>
+        <li><strong>An individual work</strong>
+          <div class="reuse-citations">
+            <p class="reuse-citation">Use the citation feature on its work page, which includes the edition credit.</p>
+            <p class="reuse-citation">When reusing the Humdrum files directly, also check the <code>!!!YEC:</code> copyright line for additional editor credits.</p>
+          </div>
+        </li>
+      </ul>
+      <p>When redistributing scores or data, preserve their credits and license notices and include a link to the applicable license. This information may appear separately from the citation—for example, in an app’s credits or a dataset’s README.</p>
+      <p>Some scores were contributed by other scholars or draw on published editions. Check each score’s credits and license; additional permission from the contributor, editor, or publisher may be needed.</p>
+      <h3 id="updates">Updating Scores</h3>
+      <p>We regularly correct and improve JRP scores. If you download, host, or share copies of JRP scores, please check the repository and update your copies, along with dependent examples, search results, statistics, and so on.</p>
+      <p>If you maintain an app, check for updates before releasing a new version. Follow the instructions below:</p>
+      <details>
+        <summary>Instructions for apps and automated tools</summary>
+        <p>Build a recurring update check into your app’s maintenance process, and run it before each release. Use the <code>main</code> branch of <a href="https://github.com/josquin-research-project/jrp-scores">the score repository</a>. Keep this source copy unmodified and store your own edits separately.</p>
+        <p>Download the source copy once:</p>
+        <pre class="documentation-command"><code>git clone --branch main https://github.com/josquin-research-project/jrp-scores.git</code></pre>
+        <ol>
+          <li><strong>Record the starting version.</strong> Save the commit used for the app’s current data. For the first import, process all scores.</li>
+          <li><strong>Get the latest files.</strong> Update the source copy and download a fresh <a href="https://raw.githubusercontent.com/josquin-research-project/jrp-website/main/_includes/metadata/works.json">works.json</a>. Record the metadata retrieval date.</li>
+          <li><strong>Find changes.</strong> Compare the saved commit with the updated source. Include added, modified, renamed, and removed files. The commands below compare the versions immediately before and after an update; if your app uses an older version, compare against its saved commit instead.</li>
+          <li><strong>Update the app.</strong> Import new and corrected scores, update renamed paths, and remove withdrawn scores from the current collection. Rebuild affected examples, searches, and statistics. Recheck credits and license notices.</li>
+          <li><strong>Preserve your edits.</strong> Review how corrections affect any local adaptations before applying them. Keep older research snapshots separately and label their versions.</li>
+          <li><strong>Record completion.</strong> After a successful import and rebuild, save the new commit and check date. If an update fails, retain the previous working data and report the failure.</li>
+        </ol>
+        <p>Run this block in one shell session to update the source copy and list changed Humdrum files:</p>
+        <pre class="documentation-command"><code>scores_before=$(git -C jrp-scores rev-parse HEAD)
+git -C jrp-scores pull --ff-only origin main &amp;&amp;
+  git -C jrp-scores diff --name-status --find-renames "$scores_before" HEAD -- '*.krn'</code></pre>
+        <p>In <code>works.json</code>, match records by <code>WORK_ID</code>, since filenames may change. Use the <code>Filename</code> and <code>COMPOSER_ID</code> fields to locate each score in the repository:</p>
+        <pre class="documentation-command"><code>https://raw.githubusercontent.com/josquin-research-project/jrp-scores/main/COMPOSER_ID/Filename</code></pre>
+      </details>
+    </section>
+
+</article>
+
+<article class="about data-reuse">
+    <h2 class="brown-border section-heading" id="commercial-use">Commercial use and AI training</h2>
+    <section>
+      <p>Although the CC BY-NC license does not authorize commercial use, we welcome inquiries about paid licenses for commercial AI training. Please <a href="/contact/">contact us</a> with a description of the material and intended use.</p>
+    </section>
+</article>

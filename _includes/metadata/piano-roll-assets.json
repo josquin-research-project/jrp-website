@@ -637,7 +637,7 @@
     "audioVerified": true
   },
   "Ano3091": {
-    "sha256": "7643fc958a72e743021d541c32010d29ed40d0671063472cc40ad55bccf946e4",
+    "sha256": "75f9a7d8d4441aa41457ffb46a04338be5316ea87a1a1e45a2e9e189ef1545a8",
     "partnames": [
       "Superius",
       "Altus",
@@ -647,7 +647,7 @@
     "audioVerified": true
   },
   "Ano3093": {
-    "sha256": "c8d2aa27b122a2f5e93c2ee34de4c9ca40f7e3813c84f6e7d929c3b167d028e6",
+    "sha256": "6f51051aed9134fb933fed6e12b29ad547a054aecc677f1e08cd8318bc504805",
     "partnames": [
       "Superius",
       "Tenor",
@@ -1265,7 +1265,7 @@
     "audioVerified": true
   },
   "Bus3005": {
-    "sha256": "3e69cec2fdbec7e4780d6bab3d013b67b39505627aecf9e67de389243b5e95c0",
+    "sha256": "b08f06ac7e6f61af61dc791b83556513efae229a64dde953ae70b009bd316bad",
     "partnames": [
       "Discantus",
       "Tenor",
@@ -1274,7 +1274,7 @@
     "audioVerified": true
   },
   "Bus3006": {
-    "sha256": "48f02a356035fa6a0280c0ebdfdcf4c585a4e451dccb883e357e082f94c9b3e6",
+    "sha256": "c88d0f72ee9894cc42519b7131d4fac026095c809f61a31d644a2f5f43c8452b",
     "partnames": [
       "Cantus",
       "Tenor",
@@ -1319,7 +1319,7 @@
     "audioVerified": true
   },
   "Bus3011": {
-    "sha256": "5db48254b4bc163dd94f00fe31af5a4f9d796627cdec1585e6dc2bb432f835d9",
+    "sha256": "775793af63443bd7c1bdefb9f9bf011b135a7617fb905c49c4d39121add0b8a7",
     "partnames": [
       "Superius",
       "Tenor",
@@ -1337,7 +1337,7 @@
     "audioVerified": true
   },
   "Bus3013": {
-    "sha256": "09d14622b68a0d72e4e729fda03d25fbf3234a5e78da97c7ade591313c3b80e7",
+    "sha256": "6791e68457512dcd3a8fdebec8199d0c93f5f21b85ee1d159b9d1dd185dbbcdb",
     "partnames": [
       "Superius",
       "Tenor",
@@ -1374,7 +1374,7 @@
     "audioVerified": true
   },
   "Bus3018": {
-    "sha256": "4abaa83c56372a0805d45f69aa3cc88cc9abb6617cd8cded3696bee3228b74da",
+    "sha256": "4937689292ca1f03a944141934595ee878b588b62ce347cbc1b0b0127fcdd41c",
     "partnames": [
       "Superius",
       "Altus",
@@ -1448,7 +1448,7 @@
     "audioVerified": true
   },
   "Bus3026": {
-    "sha256": "f206689a6ed3517d7226daf0e56b6179109f5f6bb64e400f797044fdaa55db75",
+    "sha256": "ea292f43041d809c821df84f7f264ce1180de173b46f328f52ac85f4734421bc",
     "partnames": [
       "Cantus",
       "Tenor",
@@ -1457,7 +1457,7 @@
     "audioVerified": true
   },
   "Bus3027": {
-    "sha256": "8c03a0db64f7955b1674cea1688c2535af06dde0e34b8344d5824390f1e6e7c1",
+    "sha256": "1066a7abe74d8e8799fac2e90e21d086eeb0e3bf73e2ddf0f65e2f5089d0c9c6",
     "partnames": [
       "Superius",
       "Tenor",
@@ -1494,7 +1494,7 @@
     "audioVerified": true
   },
   "Bus3034": {
-    "sha256": "aabdd56cec4e1adc4744872abc7dfb9b054ccdd7084153bd3f981fcb31bf3951",
+    "sha256": "9232518cd82ff2c194c29b7e7d19d94ce1e38b1bbda5476d02a2b1cc4cfc7671",
     "partnames": [
       "Superius",
       "Altus",
@@ -1541,7 +1541,7 @@
     "audioVerified": true
   },
   "Bus3039": {
-    "sha256": "0e9c59119eb9b51d67937296ce59552ff2c54fe7ef5d3e52755e79b52b387c23",
+    "sha256": "72766cf6738bb6a1d5bac95e8b358b54760e9abd8b70c6ff56034a06902b3393",
     "partnames": [
       "Discantus",
       "Contra",
@@ -1551,7 +1551,7 @@
     "audioVerified": true
   },
   "Bus3040": {
-    "sha256": "82d8bce5e3ff60656a524c6c91e99cc09e1d52029952b7a2fdcb462802d2481e",
+    "sha256": "e83b6d05d210ce6ebcebb2d8d86f4e825a721335d9175bc9dc70d7e2304852a3",
     "partnames": [
       "Superius",
       "Tenor",
@@ -1569,7 +1569,7 @@
     "audioVerified": true
   },
   "Bus3042": {
-    "sha256": "c403a5728748d0557a8162289a57f75c1b6737be2bd47ad6290f4b8abc7f2ce7",
+    "sha256": "f6ca0e80d73f377682fdc5bafea87ee65ef1f0ab8f4c7511585d1e8c6b02806f",
     "partnames": [
       "Superius",
       "Tenor",
@@ -1625,7 +1625,7 @@
     "audioVerified": true
   },
   "Bus3048": {
-    "sha256": "b575eac432d98ce2be37e4ab4bbe1c66d54798dfee6c7591db55424480ef4ccf",
+    "sha256": "a67bad2583cab4d5a48f004499b0f0ec39ae010a04ce1c720a8748cd97e7d6f7",
     "partnames": [
       "Superius",
       "Tenor",
@@ -2411,7 +2411,7 @@
     "audioVerified": true
   },
   "Duf3014": {
-    "sha256": "ea04b8d0fd1f14c7783378091ffa69ba49b64947c25a2ed9a72cbc630c42d31f",
+    "sha256": "8345f525a6ccd5d2354518bc4aa3d6bdbe4324695bb7372ebbe5a9872e25f97a",
     "partnames": [
       "Discantus",
       "Tenor",
@@ -3644,7 +3644,7 @@
     "audioVerified": true
   },
   "Jap3001": {
-    "sha256": "2769fc2ad5cc16f69a18f4786af4988caa82b9b3eb799eb085af138c10e361db",
+    "sha256": "e06a71d9077195770b59312561f42e63272096406028d09c8a2d40bcdb3a907f",
     "partnames": [
       "Discantus",
       "Altus",
@@ -3714,7 +3714,7 @@
     "audioVerified": true
   },
   "Jap3008": {
-    "sha256": "650e10b8f1bb3b86826b3b595cf276174f0c784505e685374b0d96a2fc961ecd",
+    "sha256": "81a6efbb520e7cc87f35aed8a88d14b9be0fb94ab342f6b9f9eef5e6dfc21024",
     "partnames": [
       "Discantus",
       "Altus",
@@ -6252,7 +6252,7 @@
     "audioVerified": true
   },
   "Jos1810": {
-    "sha256": "88ea41191bf4cb55c1d240d98d468978fe34877cc23a9aadccf0bd1a2b954426",
+    "sha256": "27d1a963aec8a6c13a20cf5898a393ca235dccde01946429a2bfef32434290bc",
     "partnames": [
       "1",
       "2",
@@ -7603,7 +7603,7 @@
     "audioVerified": true
   },
   "Jos2727": {
-    "sha256": "9caded38d9a4c7ac7136e6b98124b98d66f2d95477fb10306a040155c3f6aec7",
+    "sha256": "2caae3a667487e1aa1da1ee16ecc335c80a99ecdecb799a1e4ee1a6161000621",
     "partnames": [
       "Superius",
       "Tenor",
@@ -7703,7 +7703,7 @@
     "audioVerified": true
   },
   "Jos2802": {
-    "sha256": "653f1127cb22c17c662096f248188191d733c94a556666ffa0d385a0738ed44a",
+    "sha256": "96c5781b75019feaeeb626494af873d52813623cf984588675d80c037e0ae6f7",
     "partnames": [
       "Superius",
       "Altus",
@@ -7743,7 +7743,7 @@
     "audioVerified": true
   },
   "Jos2806": {
-    "sha256": "ae344fd645adb7cd65a891637de165562a6a65f4c2e792df8a85e069dfdcb867",
+    "sha256": "af00c283d3e718cdf774755f026048547ebbac192136eb4061ae1d0bf01e6470",
     "partnames": [
       "Superius",
       "Altus",
@@ -7803,7 +7803,7 @@
     "audioVerified": true
   },
   "Jos2812": {
-    "sha256": "308b61564eaa68f2daf53ea6c9f2585c9062c03d1a2f4853451527c91bd05ec0",
+    "sha256": "1af1a229d3e6dc0897e6a36f7a43b4ad2a0812399a2b56c03fc1d7cd3b231e02",
     "partnames": [
       "Superius",
       "Altus",
@@ -7863,7 +7863,7 @@
     "audioVerified": true
   },
   "Jos2818": {
-    "sha256": "dc19a03a99f83da6d185b151235726e41ca9e342f61926116ba9f134f1564a83",
+    "sha256": "a7f4ef4d4662f867dfdafecae9089543edc540bec66db949dff275ef20ae9305",
     "partnames": [
       "Superius",
       "Altus",
@@ -7943,7 +7943,7 @@
     "audioVerified": true
   },
   "Jos2826": {
-    "sha256": "b31df59f35c30b4be6d67306dba2dc733a2398bbc8ed583bc9b0d1f5a5eafeda",
+    "sha256": "2532fb5e4b0f480a759f39c1453af853882d65b2ff134ca8bd7cffaf95198cb4",
     "partnames": [
       "Superius",
       "Contra",
@@ -8137,7 +8137,7 @@
     "audioVerified": true
   },
   "Jos2905": {
-    "sha256": "21960fc114f04f2aba6215567d7620cd42990ada0f912e6425abf49c31cf25d5",
+    "sha256": "65b97238f2c29298756a5266b5fb174bf8ede03adf04747d652b690d2e8b763c",
     "partnames": [
       "Superius",
       "Quintus",
@@ -10955,7 +10955,7 @@
     "audioVerified": true
   },
   "Oke3012": {
-    "sha256": "f6495f4b446658074c786286cb13385a6d6fdeb4324c898d96c3d4459cf06d73",
+    "sha256": "1402a182867f6e112cb027550f4e09b0151bf42357e34b660877df5ae4b8cb36",
     "partnames": [
       "Discantus",
       "Tenor",
@@ -11038,7 +11038,7 @@
     "audioVerified": true
   },
   "Oke3021": {
-    "sha256": "022d5ac539c6d1efe348058331d1fece4f94093e46210409d8281e6e3843d774",
+    "sha256": "351764e558bb0a7dbca41d3a2596879d8c26f671705db379cc537099ebb5cda0",
     "partnames": [
       "Discantus",
       "Tenor",
@@ -13816,7 +13816,7 @@
     "audioVerified": true
   },
   "Bin3006": {
-    "sha256": "1ba5a4217afe5899dbfbb5e668069c7834dcf881ad66e7f97f0e1dd7d53aba70",
+    "sha256": "ac09907c47e9f78ca9801ade60c01e1c87fbac5960d2b9e0f5fa13dcea45cb70",
     "partnames": [
       "Discantus",
       "Tenor",
@@ -13852,7 +13852,7 @@
     "audioVerified": true
   },
   "Bin3011": {
-    "sha256": "05aa3a46b89cbe3fe53dab0a43db78e46719eb12f8d26fba34ccabd652bc7c10",
+    "sha256": "8de076cfd6b31933cfca35e7b3e3b70bd610e532333ee1e9fed5c5308bd1df04",
     "partnames": [
       "Discantus",
       "Tenor",
@@ -13915,7 +13915,7 @@
     "audioVerified": true
   },
   "Bin3018": {
-    "sha256": "9083503e5588844b556c54e1b05e65e625666f37c8edc67dd2e75328d6cf87de",
+    "sha256": "ad13f892a312cde9683d4e0544e888b70e4dad8a099cec1460a725874db0f72f",
     "partnames": [
       "Discantus",
       "Tenor",
@@ -13933,7 +13933,7 @@
     "audioVerified": true
   },
   "Bin3018.2": {
-    "sha256": "fa96937f12d97ac062baacbf2894229b5e1ffc2c4b9e2fbf6a44c1e00fd5c7ae",
+    "sha256": "23b756cfbecbd596d6443bb5860c5ee089e2f0523e99eccfd4e125390c0200da",
     "partnames": [
       "Discantus",
       "Tenor",
