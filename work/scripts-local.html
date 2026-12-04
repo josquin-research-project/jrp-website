@@ -15,13 +15,14 @@ async function displayWorkText(id) {
 	container.hidden = true;
 	container.replaceChildren();
 	try {
-		const path = Object.hasOwn(WORK_TEXT_INDEX, id) ? WORK_TEXT_INDEX[id] : null;
+		const importedText = crossProjectText(id);
+		const path = importedText ? importedText.path : (Object.hasOwn(WORK_TEXT_INDEX, id) ? WORK_TEXT_INDEX[id] : null);
 		if (!path) return;
 		if (typeof path !== "string" || !path.startsWith("texts/") ||
 			!path.endsWith(".txt") || path.split("/").includes("..")) {
 			throw new Error(`Invalid text path for ${id}`);
 		}
-		const response = await fetch(WORK_TEXT_BASE_URL + path.split("/").map(encodeURIComponent).join("/"));
+		const response = await fetch((importedText?.base || WORK_TEXT_BASE_URL) + path.split("/").map(encodeURIComponent).join("/"));
 		if (!response.ok) throw new Error(`Work text: HTTP ${response.status}`);
 		const text = (await response.text()).replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n").replace(/\n+$/, "");
 		if (!text.trim() || !container.isConnected || request !== workTextRequest) return;
@@ -845,6 +846,7 @@ function hasMultipleSections(jrpid) {
 //
 
 function displayWork(jrpid) {
+	if (crossProjectRedirect(jrpid)) return;
 	displayWorkText(jrpid);
 	InitializeWorklistFlat();
 	InitializeComposerIndex();

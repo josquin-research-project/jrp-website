@@ -3,6 +3,10 @@ function createAssetDelivery(base, index, servers) {
   base = base.replace(/\/$/, '') + '/';
   function candidates(source) {
     if (!source || source === '#unavailable-score') return [];
+    if (typeof crossProjectCandidates === 'function') {
+      const imported = crossProjectCandidates(source);
+      if (imported !== null) return imported;
+    }
     // Published JRP PDFs come only from the verified R2 index.
     const pdfName = source.split('/').pop();
     if (pdfName.endsWith('.pdf')) {

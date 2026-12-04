@@ -207,7 +207,7 @@ function renderBrowseResults() {
 	    <tr>
 	      <td>${getComposerDisplayFromWork(w)}</td>
 	      <td>
-	        <a href="/work?id=${w.WORK_ID}">
+	        <a href="${crossProjectWorkUrl(w.WORK_ID)}">
 	          ${w.Title}
 	        </a>${formatWorkAlias(w.WORK_ID)}${formatRepertoireSourceSuffix(w.WORK_ID)}
 	      </td>

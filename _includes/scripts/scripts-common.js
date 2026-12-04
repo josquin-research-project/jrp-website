@@ -1,8 +1,11 @@
 {% include scripts/asset-delivery.js %}
+{% include scripts/cross-project.js %}
+const CROSS_PROJECT = {% include metadata/cross-project.json %};
 const ASSET_DELIVERY = createAssetDelivery(
   {{ site.asset_base_url | jsonify }},
   {% include metadata/cloudflare-assets.json %},
   []);
+Object.assign(ASSET_DELIVERY.index.pdfs, crossProjectPdfIndex());
 // GLOBAL VARIABLES:
 var WORKLIST;										 // Master index of works in JRP database.
 var WORKLISTrecent = [];						 // List of works reverse sorted by add date.
