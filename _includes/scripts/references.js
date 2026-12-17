@@ -17,8 +17,7 @@ function DisplayScoreCredit(jrpid, target) {
 		return;
 	}
 
-	var editor = FormatCreditNames(entry["Edition source"]) ||
-		"the Josquin Research Project";
+	var editor = GetScoreEditor(entry);
 	var editorLink = String(entry["Edition URL"] || "").trim();
 	AppendScoreCreditLine(element, "Edited by ", editor, editorLink);
 
@@ -83,6 +82,17 @@ function FormatCreditNames(value) {
 	}
 
 	return names.slice(0, -1).join(", ") + ", and " + names[names.length - 1];
+}
+
+function GetScoreEditor(entry) {
+	var editor = FormatCreditNames(entry["Edition source"]);
+	if (editor) {
+		return editor;
+	}
+	if (entry["Source project"] === "1520s") {
+		return "The 1520s Project";
+	}
+	return "the Josquin Research Project";
 }
 
 

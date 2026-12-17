@@ -40,7 +40,7 @@
         if (!work) return;
         const title = document.createElement("i");
         title.textContent = [work.Title, work.WORK_ID === id ? work.Subtitle : ""].filter(Boolean).join(": ");
-        const editor = (FormatCreditNames(work["Edition source"]) || "Josquin Research Project")
+        const editor = GetScoreEditor(work)
             .replace(/^the Josquin Research Project$/i, "Josquin Research Project");
         const isNote = format.value === "note";
         const composer = String(work.Composer || "Anonymous").trim();
