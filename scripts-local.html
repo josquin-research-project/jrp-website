@@ -263,9 +263,10 @@ function printWorklistRecentEntry(entry) {
 	if (matches && matches.length > 1) {
 		title = title.replace(matches[1], "");
 	}
+	if (title) title = `<i>${title}</i>`;
 	var subtitle = entry.Subtitle;
 	if (subtitle) {
-		title += ` <i>${subtitle}</i>`;
+		title += `, ${subtitle}`;
 	}
 
 	var jrpid    = entry.WORK_ID;

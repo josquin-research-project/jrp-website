@@ -145,7 +145,8 @@ function getJosquinDataUrl(jrpid, type, base) {
 }
 
 function getActivityPlotUrl(sectionId, type) {
-  return `${JOSQUIN_DATA}${sectionId}-activity-${type}-notitle.png`;
+  const url = `${JOSQUIN_DATA}${sectionId}-activity-${type}-notitle.png`;
+  return ASSET_DELIVERY.candidates(url)[0] || url;
 }
 
 async function resolveJosquinAssetUrl(primaryUrl) {
