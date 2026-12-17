@@ -180,8 +180,8 @@ function formatCommentaryMovements(value, workinfo) {
 		return "";
 	}
 	let names = {K: "Kyrie", G: "Gloria", C: "Credo", S: "Sanctus", A: "Agnus"};
-	if (workinfo.Genre === "mass" && /requiem/i.test(workinfo.Title || "")) {
-		names = {I: "Introit", K: "Kyrie", G: "Gradual", R: "Responsorium", V: "Versus", O: "Offertory", S: "Sanctus", A: "Agnus", C: "Communion"};
+	if (workinfo.Genre === "mass" && /\b(?:requiem|defunctis|profunctis)\b/i.test(workinfo.Title || "")) {
+		names = {I: "Introit", K: "Kyrie", G: "Gradual", T: "Tract", R: "Responsorium", V: "Versus", O: "Offertory", S: "Sanctus", A: "Agnus", C: "Communion"};
 	}
 	let codes = Array.from(movements);
 	if (!codes.every(code => names[code])) {
