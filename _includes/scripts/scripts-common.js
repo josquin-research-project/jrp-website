@@ -919,9 +919,10 @@ function getComposerDisplayFromWork(work) {
   const composerIds = splitComposerIds(work.COMPOSER_ID);
   if (!composerIds.length) return "";
 
-  // support both the correct key and the legacy typo key in works.json
+  // Preserve Improbable precedence and accept the legacy Implausible typo.
   const improbableRaw =
     work["Improbable attribution"] ||
+    work["Implausible attribution"] ||
     work["Implausible attrribution"] ||
     "";
 
@@ -951,6 +952,7 @@ function getComposerShortFromIds(composerIdString) {
 function getImprobableComposerIds(work) {
   return splitComposerIds(
     work?.["Improbable attribution"] ||
+    work?.["Implausible attribution"] ||
     work?.["Implausible attrribution"] ||
     ""
   );

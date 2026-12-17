@@ -1,6 +1,185 @@
 {
   "version": 1,
   "project": "jrp",
-  "works": {},
-  "assets": {}
+  "works": {
+    "Fvr1003a": {
+      "project": "1520s",
+      "display": "Full",
+      "url": "https://1520s-project.org/work/?id=Fvr1003a"
+    },
+    "Fvr1003b": {
+      "project": "1520s",
+      "display": "Full",
+      "url": "https://1520s-project.org/work/?id=Fvr1003b"
+    },
+    "Fvr1003c": {
+      "project": "1520s",
+      "display": "Full",
+      "url": "https://1520s-project.org/work/?id=Fvr1003c"
+    },
+    "Fvr1003d": {
+      "project": "1520s",
+      "display": "Full",
+      "url": "https://1520s-project.org/work/?id=Fvr1003d"
+    },
+    "Fvr1003e": {
+      "project": "1520s",
+      "display": "Full",
+      "url": "https://1520s-project.org/work/?id=Fvr1003e"
+    }
+  },
+  "assets": {
+    "project": "1520s",
+    "base": "https://assets.1520s-project.org/1520s/",
+    "ids": [
+      "Fvr1003",
+      "Fvr1003a",
+      "Fvr1003b",
+      "Fvr1003c",
+      "Fvr1003d",
+      "Fvr1003e"
+    ],
+    "pdfs": {
+      "Fvr1003a-no_edit.pdf": "pdfs/Fvr/Fvr1003a-no_edit.pdf",
+      "Fvr1003a-edit.pdf": "pdfs/Fvr/Fvr1003a-edit.pdf",
+      "Fvr1003b-no_edit.pdf": "pdfs/Fvr/Fvr1003b-no_edit.pdf",
+      "Fvr1003b-edit.pdf": "pdfs/Fvr/Fvr1003b-edit.pdf",
+      "Fvr1003-no_edit.pdf": "pdfs/Fvr/Fvr1003-no_edit.pdf",
+      "Fvr1003-edit.pdf": "pdfs/Fvr/Fvr1003-edit.pdf",
+      "Fvr1003d-no_edit.pdf": "pdfs/Fvr/Fvr1003d-no_edit.pdf",
+      "Fvr1003d-edit.pdf": "pdfs/Fvr/Fvr1003d-edit.pdf",
+      "Fvr1003e-no_edit.pdf": "pdfs/Fvr/Fvr1003e-no_edit.pdf",
+      "Fvr1003e-edit.pdf": "pdfs/Fvr/Fvr1003e-edit.pdf",
+      "Fvr1003c-no_edit.pdf": "pdfs/Fvr/Fvr1003c-no_edit.pdf",
+      "Fvr1003c-edit.pdf": "pdfs/Fvr/Fvr1003c-edit.pdf"
+    },
+    "sources": {
+      "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003a-Missa-La_sol_mi_fa_re-Kyrie--Munich_7.krn": "score-assets/Fvr1003a.krn",
+      "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003b-Missa-La_sol_mi_fa_re-Gloria--Munich_7.krn": "score-assets/Fvr1003b.krn",
+      "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003d-Missa-La_Sol_Mi_Fa_Re-Sanctus--Munich_7.krn": "score-assets/Fvr1003d.krn",
+      "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003e-Missa-La_Sol_Mi_Fa_Re-Agnus--Munich_7.krn": "score-assets/Fvr1003e.krn",
+      "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003d-Missa-La_sol_mi_fa_re-Sanctus--Munich_7.krn": "score-assets/Fvr1003d.krn",
+      "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003e-Missa-La_sol_mi_fa_re-Agnus--Munich_7.krn": "score-assets/Fvr1003e.krn",
+      "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003c-Missa-La_sol_mi_fa_re-Credo--Munich_7.krn": "score-assets/Fvr1003c.krn"
+    },
+    "blocked": [],
+    "availability": {
+      "Fvr1003d": {
+        "type": "section",
+        "baseId": "Fvr1003",
+        "humdrum": true,
+        "humdrumData": true,
+        "mei": true,
+        "musicxml": true,
+        "midi": true,
+        "mp3": true,
+        "timemap": true,
+        "rangeAttack": true,
+        "rangeDuration": true,
+        "activityMerged": true,
+        "activitySeparate": true,
+        "incipit": false,
+        "musedata": false,
+        "range": true,
+        "activity": true
+      },
+      "Fvr1003e": {
+        "type": "section",
+        "baseId": "Fvr1003",
+        "humdrum": true,
+        "humdrumData": true,
+        "mei": true,
+        "musicxml": true,
+        "midi": true,
+        "mp3": true,
+        "timemap": true,
+        "rangeAttack": true,
+        "rangeDuration": true,
+        "activityMerged": true,
+        "activitySeparate": true,
+        "incipit": false,
+        "musedata": false,
+        "range": true,
+        "activity": true
+      },
+      "Fvr1003": {
+        "type": "section",
+        "baseId": "Fvr1003",
+        "humdrum": false,
+        "humdrumData": false,
+        "mei": false,
+        "musicxml": false,
+        "midi": false,
+        "mp3": false,
+        "timemap": false,
+        "rangeAttack": false,
+        "rangeDuration": false,
+        "activityMerged": false,
+        "activitySeparate": false,
+        "incipit": false,
+        "musedata": false,
+        "range": false,
+        "activity": false
+      },
+      "Fvr1003b": {
+        "type": "section",
+        "baseId": "Fvr1003",
+        "humdrum": true,
+        "humdrumData": true,
+        "mei": true,
+        "musicxml": true,
+        "midi": true,
+        "mp3": true,
+        "timemap": true,
+        "rangeAttack": true,
+        "rangeDuration": true,
+        "activityMerged": true,
+        "activitySeparate": true,
+        "incipit": false,
+        "musedata": false,
+        "range": true,
+        "activity": true
+      },
+      "Fvr1003a": {
+        "type": "section",
+        "baseId": "Fvr1003",
+        "humdrum": true,
+        "humdrumData": true,
+        "mei": true,
+        "musicxml": true,
+        "midi": true,
+        "mp3": true,
+        "timemap": true,
+        "rangeAttack": true,
+        "rangeDuration": true,
+        "activityMerged": true,
+        "activitySeparate": true,
+        "incipit": false,
+        "musedata": false,
+        "range": true,
+        "activity": true
+      },
+      "Fvr1003c": {
+        "type": "section",
+        "baseId": "Fvr1003",
+        "humdrum": true,
+        "humdrumData": true,
+        "mei": true,
+        "musicxml": true,
+        "midi": true,
+        "mp3": true,
+        "timemap": true,
+        "rangeAttack": true,
+        "rangeDuration": true,
+        "activityMerged": true,
+        "activitySeparate": true,
+        "incipit": false,
+        "musedata": false,
+        "range": true,
+        "activity": true
+      }
+    },
+    "textBase": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/",
+    "texts": {}
+  }
 }

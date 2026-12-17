@@ -1672,5 +1672,13 @@
 		"Fols./pp./no.": "16v–17r",
 		"Attribution": "Binchoys",
 		"Notes": "One stanza only"
+	},
+	{
+		"Source": "Munich 7",
+		"Earliest Source": "yes",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2061/",
+		"Fols./pp./no.": "fols. 77v–89r",
+		"Attribution": "Robertus de Fevin pie memorie",
+		"WORK_ID": "Fvr1003"
 	}
 ]
